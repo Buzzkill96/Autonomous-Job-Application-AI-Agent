@@ -1,0 +1,23 @@
+# ---- Personal data: never commit ----
+profile.md
+tracker.csv
+review_queue.md
+linkedin_ready.md
+resume/master.json
+resume/tailored/
+
+# Generated resume files anywhere
+*.pdf
+resume/**/*.html
+
+# Local Claude settings / secrets
+.claude/settings.local.json
+.env
+*.local.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+__pycache__/
+.vscode/
+.idea/

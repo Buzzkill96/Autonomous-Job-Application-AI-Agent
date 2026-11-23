@@ -1,0 +1,46 @@
+{
+  "_note": "MASTER SOURCE OF TRUTH. Copy to resume/master.json (gitignored) and replace with your real facts. Tailored resumes may only reorder, trim, or re-word these facts; build_resume.py refuses any employer, title, date, number or skill that is not here.",
+  "name": "Alex Example",
+  "location": "Bengaluru, India · Open to relocation",
+  "headline": "Product Manager | B2B SaaS | Customer Insights | Data-driven Prioritisation",
+  "contact": ["+91-00000-00000", "alex@example.com", "linkedin.com/in/alex-example"],
+  "summary": "Product-minded professional with 6 years in B2B operations and analytics. Sizes customer problems, writes requirements, aligns Product and Engineering, and runs UAT through launch. Led a workflow fix that cut manual handling by 40% across 3 regions.",
+  "projects": [
+    {
+      "title": "Feedback Insights Prototype — side project",
+      "bullets": [
+        "Built a prototype that clusters customer feedback into themes and ranks issues by impact.",
+        "Wrote the PRD: problem framing, personas, success metrics and MVP scope."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Example Corp",
+      "role": "Senior Analyst – Programs",
+      "dates": "Jan 2022 – Present",
+      "place": "Bengaluru",
+      "bullets": [
+        "Identified a recurring workflow defect, sized its impact, defined the fix with Engineering and ran UAT; cut manual handling by 40% across 3 regions.",
+        "Built dashboards tracking customer satisfaction used in weekly leadership reviews."
+      ]
+    },
+    {
+      "company": "Sample Ltd",
+      "role": "Analyst – Operations",
+      "dates": "Jun 2019 – Dec 2021",
+      "place": "Pune",
+      "bullets": [
+        "Ran root-cause analysis on escalations and proposed process changes adopted by 2 teams."
+      ]
+    }
+  ],
+  "education": [
+    {"school": "Example Institute of Technology", "detail": "B.Tech, Engineering", "dates": "2015 – 2019"}
+  ],
+  "skills": {
+    "Product": ["Customer Discovery", "Requirements & PRDs", "Prioritisation (RICE)", "UAT & Launch", "Stakeholder Alignment"],
+    "Data": ["SQL", "Python", "Power BI", "Advanced Excel"],
+    "AI": ["LLMs", "Prompt Engineering"]
+  }
+}
