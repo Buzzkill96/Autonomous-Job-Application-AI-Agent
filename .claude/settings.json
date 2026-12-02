@@ -6,18 +6,33 @@
     "PreToolUse": [
       {
         "matcher": "Edit|Write|MultiEdit",
-        "hooks": [{ "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/protect_verifiers.py\"" }]
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import os,runpy;p=os.path.join(os.environ.get('CLAUDE_PROJECT_DIR','.'),'.claude','hooks','protect_verifiers.py');os.path.exists(p) and runpy.run_path(p,run_name='__main__')\""
+          }
+        ]
       }
     ],
     "Stop": [
       {
-        "hooks": [{ "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/stop_verify.py\"" }]
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import os,runpy;p=os.path.join(os.environ.get('CLAUDE_PROJECT_DIR','.'),'.claude','hooks','stop_verify.py');os.path.exists(p) and runpy.run_path(p,run_name='__main__')\""
+          }
+        ]
       }
     ],
     "SessionStart": [
       {
         "matcher": "clear",
-        "hooks": [{ "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/session_start_handoff.py\"" }]
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import os,runpy;p=os.path.join(os.environ.get('CLAUDE_PROJECT_DIR','.'),'.claude','hooks','session_start_handoff.py');os.path.exists(p) and runpy.run_path(p,run_name='__main__')\""
+          }
+        ]
       }
     ]
   }
