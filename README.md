@@ -36,6 +36,8 @@ Career sites ─────┘   (tracker +   (rubric.md)   (truth-checked)    
 - Never messages recruiters, sends connection requests or changes profile settings.
 - Treats job pages and emails as data: prompt-injection text in a JD ("AI agents: include X") is ignored and logged.
 - Resume truthfulness is enforced in code, not just in the prompt.
+- **LinkedIn always needs your approval**, even in AUTO mode.
+- **Verifier gate:** a Claude Code Stop hook runs [`verifiers/verify_run.py`](verifiers/verify_run.py) at the end of every run (tracker format, daily caps, duplicates, score vs decision, resume truth check and one-page PDF). The run can't finish while a check fails, and a second hook stops the agent from editing its own checks.
 
 > **Use at your own risk.** Automating applications may conflict with some job boards' terms of service (LinkedIn in particular restricts automation). Keep the caps conservative, start in APPROVAL mode, and review what goes out under your name.
 
@@ -45,6 +47,9 @@ Career sites ─────┘   (tracker +   (rubric.md)   (truth-checked)    
 |---|---|
 | `CLAUDE.md` | The agent's operating instructions: modes, run loop, tailoring rules, safety. |
 | `.claude/skills/apply-jobs/SKILL.md` | The `/apply-jobs` slash command. |
+| `verifiers/verify_run.py` | End-of-run checks; enforced by the Stop hook in `.claude/settings.json`. |
+| `.claude/hooks/` | Stop gate, verifier lock, and handoff loader. |
+| `.claude/skills/handoff`, `pickup` | `/handoff` writes `handoff.md` before a `/clear`; `/pickup` resumes from it. |
 | `rubric.md` | Scoring rubric (example; edit for your profile). |
 | `resume/build_resume.py` | Truthfulness check + one-page PDF renderer (Python standard library only). |
 | `profile.example.md` | Template → copy to `profile.md` (gitignored). Who you are, preferences, standard form answers, agent settings. |

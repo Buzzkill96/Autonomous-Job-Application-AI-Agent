@@ -21,3 +21,6 @@ Thumbs.db
 __pycache__/
 .vscode/
 .idea/
+
+# Session handoff notes (local only)
+handoff.md
